@@ -99,6 +99,11 @@ Add `--mean-report` when aggregating multiple runs.
 3. **Evaluation stops early** &mdash; Remove `--question-begin`/`--question-end` overrides or double-check benchmark length.
 4. **Speed script feels slow** &mdash; The current implementation re-tokenizes baseline outputs. For large sweeps, subsample the JSONL or adapt the script to cache encodings.
 
+## End-to-end chat
+```
+bash chat.sh
+```
+
 ## Citation
 If LogitSpec helps your research, please cite:
 ```bibtex
